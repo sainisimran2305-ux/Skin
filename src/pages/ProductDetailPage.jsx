@@ -58,7 +58,7 @@ export default function ProductDetailPage() {
 
           {/* Thumbnails */}
           <div className="flex gap-4">
-            {[product.image, product.secondaryImage].map((img, idx) => (
+            {[product.image, product.secondaryImage].filter(Boolean).map((img, idx) => (
               <button
                 key={idx}
                 onClick={() => setActiveImage(img)}

@@ -86,7 +86,7 @@ export default function AuthGatewayPage() {
   return (
     <div className="min-h-screen bg-background flex flex-col justify-between py-12 px-4 sm:px-6 lg:px-8">
       <div className="max-w-md w-full mx-auto space-y-6">
-        
+
         {/* Brand Header */}
         <div className="text-center space-y-2">
           <div className="inline-flex items-center gap-2 bg-surface-container-high px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-widest text-primary border border-outline-variant/40 shadow-sm">
@@ -110,7 +110,7 @@ export default function AuthGatewayPage() {
 
         {/* Auth Box */}
         <div className="bg-surface-container-lowest p-6 sm:p-8 rounded-3xl border border-outline-variant/40 shadow-xl space-y-6">
-          
+
           {/* Tab Selector */}
           <div className="grid grid-cols-2 p-1 bg-surface-container rounded-2xl border border-outline-variant/30">
             <button
@@ -120,11 +120,10 @@ export default function AuthGatewayPage() {
                 setError('');
                 setSuccessMsg('');
               }}
-              className={`py-2.5 rounded-xl text-xs font-bold transition ${
-                activeTab === 'login'
+              className={`py-2.5 rounded-xl text-xs font-bold transition ${activeTab === 'login'
                   ? 'bg-surface-container-lowest text-primary shadow-sm'
                   : 'text-on-surface-variant hover:text-on-surface'
-              }`}
+                }`}
             >
               Sign In
             </button>
@@ -135,11 +134,10 @@ export default function AuthGatewayPage() {
                 setError('');
                 setSuccessMsg('');
               }}
-              className={`py-2.5 rounded-xl text-xs font-bold transition ${
-                activeTab === 'signup'
+              className={`py-2.5 rounded-xl text-xs font-bold transition ${activeTab === 'signup'
                   ? 'bg-surface-container-lowest text-primary shadow-sm'
                   : 'text-on-surface-variant hover:text-on-surface'
-              }`}
+                }`}
             >
               Create Customer Account
             </button>

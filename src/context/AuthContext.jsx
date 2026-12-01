@@ -9,7 +9,7 @@ const USERS_DB_KEY = 'prakriti_registered_users_v3';
 export const ADMIN_CREDENTIALS = {
   name: 'Simran Saini (Admin)',
   email: 'sainisimran2304@gmail.com',
-  password: 'simran',
+  password: 'simmi',
   role: 'owner',
 };
 

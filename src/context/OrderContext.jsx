@@ -1,4 +1,5 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
+import { getApiBaseUrl } from '../utils/api';
 
 const OrderContext = createContext();
 
@@ -99,7 +100,7 @@ export const DEFAULT_ORDERS = [
   }
 ];
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
+const API_BASE_URL = getApiBaseUrl();
 const STORAGE_KEY = 'prakriti_orders_v2';
 
 export const OrderProvider = ({ children }) => {

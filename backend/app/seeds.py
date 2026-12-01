@@ -25,8 +25,8 @@ SEED_PRODUCTS = [
       "250ml"
     ],
     "selectedVolume": "150ml",
-    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-24.jpg",
+    "secondaryImage": "/products/pdf-img-20.jpg",
     "description": "Cold-pressed Himalayan Neem paired with clarifying Australian Tea Tree hydrosol and Willow Bark. This non-stripping gel wash sweeps away congested sebum, unclogs pores, and purifies acne-prone skin while maintaining pH 5.5 balance.",
     "keyIngredients": [
       "Wild Himalayan Neem",
@@ -63,8 +63,8 @@ SEED_PRODUCTS = [
       "250ml"
     ],
     "selectedVolume": "150ml",
-    "image": "https://images.unsplash.com/photo-1608248597263-00079e95a329?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-25.jpg",
+    "secondaryImage": "/products/pdf-img-30.jpg",
     "description": "An artisanal emulsion of Kashmiri Saffron stigmas, cold-pressed Wild Rosehip seed oil, and raw Shorea butter. Melts away makeup and cellular debris while infusing the lipid barrier with deep essential fatty acids.",
     "keyIngredients": [
       "Kashmiri Saffron",
@@ -100,8 +100,8 @@ SEED_PRODUCTS = [
       "150ml"
     ],
     "selectedVolume": "150ml",
-    "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-30.jpg",
+    "secondaryImage": "/products/pdf-img-03.jpg",
     "description": "Formulated for hypersensitive, easily irritated, and reactive complexions. Features Centella Asiatica (Gotu Kola) and German Chamomile hydrosol in a self-foaming cloud dispenser that prevents barrier friction.",
     "keyIngredients": [
       "Centella Asiatica (Gotu Kola)",
@@ -138,8 +138,8 @@ SEED_PRODUCTS = [
       "250ml"
     ],
     "selectedVolume": "150ml",
-    "image": "https://images.unsplash.com/photo-1567928815117-ac372134c441?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-20.jpg",
+    "secondaryImage": "/products/pdf-img-23.jpg",
     "description": "Harmonizes complex combination skin by targeting the oily T-zone while quenching dehydrated cheeks. Infused with Nilgiri Green Tea polyphenols, fermented rice water, and mountain Aloe Vera.",
     "keyIngredients": [
       "Nilgiri Green Tea Extract",
@@ -176,8 +176,8 @@ SEED_PRODUCTS = [
       "150ml"
     ],
     "selectedVolume": "150ml",
-    "image": "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-29.jpg",
+    "secondaryImage": "/products/pdf-img-03.jpg",
     "description": "Natural Papain fruit enzymes gently dissolve dead keratin layers without abrasive physical particles. Blended with precious Kumkumadi oil, Licorice, and Wild Turmeric to revitalize tired, aging, or sun-dull skin.",
     "keyIngredients": [
       "Natural Papain Enzyme",
@@ -215,8 +215,8 @@ SEED_PRODUCTS = [
       "200ml"
     ],
     "selectedVolume": "100ml",
-    "image": "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-17.jpg",
+    "secondaryImage": "/products/pdf-img-12.jpg",
     "description": "Pure steam-distilled Witch Hazel extract blended with Himalayan Wild Spearmint and Niacinamide (Vitamin B3). Tightens enlarged pores, removes residual impurities, and controls mid-day shine.",
     "keyIngredients": [
       "Distilled Witch Hazel",
@@ -253,8 +253,8 @@ SEED_PRODUCTS = [
       "200ml"
     ],
     "selectedVolume": "100ml",
-    "image": "https://images.unsplash.com/photo-1608248597263-00079e95a329?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-16.jpg",
+    "secondaryImage": "/products/pdf-img-12.jpg",
     "description": "Steam-distilled at dawn from Kannauj Damask Rose petals and enriched with Tremella Snow Mushroom\u2014nature's super-hyaluronic acid that holds 500x its weight in water. Drenches dry dermal layers.",
     "keyIngredients": [
       "Kannauj Damask Rose Water",
@@ -290,8 +290,8 @@ SEED_PRODUCTS = [
       "100ml"
     ],
     "selectedVolume": "100ml",
-    "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-15.jpg",
+    "secondaryImage": "/products/pdf-img-17.jpg",
     "description": "Single-source steam distillation of organic Kashmir Lavender blossoms and Calendula petals. Instantly calms flushed, irritated skin, re-establishes healthy skin barrier pH, and soothes windburn or sun stress.",
     "keyIngredients": [
       "Kashmir Lavender Distillate",
@@ -327,8 +327,8 @@ SEED_PRODUCTS = [
       "100ml"
     ],
     "selectedVolume": "100ml",
-    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-12.jpg",
+    "secondaryImage": "/products/pdf-img-16.jpg",
     "description": "An earthy, cooling fusion of Wild Khus (Vetiver root) hydrosol, fresh Cucumber water, and sacred Lotus blossom extract. Keeps oily forehead/chin matte while providing moisture to cheeks.",
     "keyIngredients": [
       "Wild Khus (Vetiver Root)",
@@ -364,8 +364,8 @@ SEED_PRODUCTS = [
       "100ml"
     ],
     "selectedVolume": "100ml",
-    "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1608248597263-00079e95a329?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-14.jpg",
+    "secondaryImage": "/products/pdf-img-16.jpg",
     "description": "An active botanical essence combining Kashmir Saffron hydrosol with Ferulic acid from rice bran and Gotu Kola. Shields skin from oxidative photo-aging and restores a lit-from-within glow.",
     "keyIngredients": [
       "Kashmiri Saffron Distillate",
@@ -402,8 +402,8 @@ SEED_PRODUCTS = [
       "50ml"
     ],
     "selectedVolume": "30ml",
-    "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-07.jpg",
+    "secondaryImage": "/products/pdf-img-18.jpg",
     "description": "Standardized Black Willow Bark extract providing 2% natural salicylic acid paired with bio-fermented Zinc PCA and 5% Niacinamide. Clears clogged pores, diminishes post-acne dark marks, and normalizes sebum production.",
     "keyIngredients": [
       "Black Willow Bark (2% Natural BHA)",
@@ -440,8 +440,8 @@ SEED_PRODUCTS = [
       "50ml"
     ],
     "selectedVolume": "30ml",
-    "image": "https://images.unsplash.com/photo-1608248597263-00079e95a329?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-18.jpg",
+    "secondaryImage": "/products/pdf-img-37.jpg",
     "description": "Authentic classical formulation enriched with A-grade Kashmiri Saffron, Wild Rosehip seed oil, Manjistha, and Red Sandalwood. Deeply nourishes parched lipid layers, balances hyperpigmentation, and awakens dull complexions.",
     "keyIngredients": [
       "Kashmiri Saffron Stigmas",
@@ -477,8 +477,8 @@ SEED_PRODUCTS = [
       "30ml"
     ],
     "selectedVolume": "30ml",
-    "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-14.jpg",
+    "secondaryImage": "/products/pdf-img-18.jpg",
     "description": "Contains 80% concentrated Centella Asiatica (Gotu Kola) extract and fermented Colloidal Oats to immediately quell stinging, allergic reactions, eczema flare-ups, and over-exfoliated skin barrier breakdown.",
     "keyIngredients": [
       "80% Centella Asiatica Extract",
@@ -514,8 +514,8 @@ SEED_PRODUCTS = [
       "30ml"
     ],
     "selectedVolume": "30ml",
-    "image": "https://images.unsplash.com/photo-1567928815117-ac372134c441?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-37.jpg",
+    "secondaryImage": "/products/pdf-img-18.jpg",
     "description": "Wild Himalayan Amla\u2014nature\u2019s most concentrated source of stable Vitamin C\u2014blended with Kakadu Plum, Sea Buckthorn, and Ferulic acid. Evens combination skin tone, fades post-blemish discoloration, and boosts collagen synthesis.",
     "keyIngredients": [
       "Wild Himalayan Amla",
@@ -551,8 +551,8 @@ SEED_PRODUCTS = [
       "30ml"
     ],
     "selectedVolume": "30ml",
-    "image": "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1608248597263-00079e95a329?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-33.jpg",
+    "secondaryImage": "/products/pdf-img-36.jpg",
     "description": "Powered by 2% pure Bakuchiol extracted from Ayurvedic Babchi seeds and adaptogenic Ashwagandha root. Delivers all the collagen-boosting and firming benefits of clinical retinol with zero redness, peeling, or sun sensitivity.",
     "keyIngredients": [
       "Ayurvedic Babchi Seed (2% Bakuchiol)",
@@ -590,8 +590,8 @@ SEED_PRODUCTS = [
       "100ml"
     ],
     "selectedVolume": "50ml",
-    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1567928815117-ac372134c441?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-02.jpg",
+    "secondaryImage": "/products/pdf-img-01.jpg",
     "description": "A weightless burst of water-gel hydration powered by Prickly Pear Cactus water and fresh Mountain Aloe Vera fillet. Delivers 72 hours of moisture without clogging a single pore or adding shine.",
     "keyIngredients": [
       "Prickly Pear Cactus Water",
@@ -628,8 +628,8 @@ SEED_PRODUCTS = [
       "100ml"
     ],
     "selectedVolume": "50ml",
-    "image": "https://images.unsplash.com/photo-1608248597263-00079e95a329?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-01.jpg",
+    "secondaryImage": "/products/pdf-img-02.jpg",
     "description": "An intensive botanical recovery cream combining wild Shorea butter with plant-derived Squalane, Borage oil, and biomimetic ceramides. Seals in moisture, prevents trans-epidermal water loss, and relieves dry flaking.",
     "keyIngredients": [
       "Wild Shorea (Sal Tree) Butter",
@@ -665,8 +665,8 @@ SEED_PRODUCTS = [
       "50ml"
     ],
     "selectedVolume": "50ml",
-    "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-28.jpg",
+    "secondaryImage": "/products/pdf-img-02.jpg",
     "description": "Specifically created for sensitive, reactive, and eczema-prone complexions. Micronized Colloidal Oatmeal and 5 essential plant ceramides cushion irritated nerve endings and extinguish inflammatory flare-ups.",
     "keyIngredients": [
       "Micronized Colloidal Oats",
@@ -702,8 +702,8 @@ SEED_PRODUCTS = [
       "50ml"
     ],
     "selectedVolume": "50ml",
-    "image": "https://images.unsplash.com/photo-1567928815117-ac372134c441?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-01.jpg",
+    "secondaryImage": "/products/pdf-img-02.jpg",
     "description": "An intelligent, featherweight emulsion crafted for combination skin. Provides deep cellular hydration to dry cheeks while balancing the oil-producing sebaceous glands of the forehead and nose.",
     "keyIngredients": [
       "Nilgiri Green Tea Polyphenols",
@@ -740,8 +740,8 @@ SEED_PRODUCTS = [
       "100ml"
     ],
     "selectedVolume": "50ml",
-    "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1608248597263-00079e95a329?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-35.jpg",
+    "secondaryImage": "/products/pdf-img-34.jpg",
     "description": "An opulent rejuvenating cream packed with Ashwagandha adaptogens, Gotu Kola (Centella), Shorea butter, and Pomegranate seed oil. Works synchronously with your skin's nocturnal circadian repair cycle to firm skin contours.",
     "keyIngredients": [
       "Wild Ashwagandha Root",
@@ -779,8 +779,8 @@ SEED_PRODUCTS = [
       "100ml"
     ],
     "selectedVolume": "50ml",
-    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1567928815117-ac372134c441?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-32.jpg",
+    "secondaryImage": "/products/pdf-img-13.jpg",
     "description": "A breakthrough non-nano zinc sunscreen designed specifically for Indian weather. Provides broad-spectrum UVA/UVB defense with an invisible matte finish, zero greasy shine, zero white cast, and no pore-clogging silicones.",
     "keyIngredients": [
       "Non-Nano Mineral Zinc Oxide",
@@ -816,8 +816,8 @@ SEED_PRODUCTS = [
       "50ml"
     ],
     "selectedVolume": "50ml",
-    "image": "https://images.unsplash.com/photo-1608248597263-00079e95a329?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-31.jpg",
+    "secondaryImage": "/products/pdf-img-32.jpg",
     "description": "Replaces heavy, chalky sunblocks with an ultra-hydrating, glow-giving sun fluid. Infused with plant-derived Squalane, cold-pressed Wild Rosehip oil, and multi-weight Hyaluronic acid for a dewy radiance.",
     "keyIngredients": [
       "Plant-Derived Squalane",
@@ -853,8 +853,8 @@ SEED_PRODUCTS = [
       "50ml"
     ],
     "selectedVolume": "50ml",
-    "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-19.jpg",
+    "secondaryImage": "/products/pdf-img-32.jpg",
     "description": "A 100% pure physical mineral sunscreen formulated without chemical filters, synthetic fragrances, or essential oils. Blended with soothing natural Calamine and German Chamomile to prevent redness and sun rash.",
     "keyIngredients": [
       "Natural Calamine",
@@ -890,8 +890,8 @@ SEED_PRODUCTS = [
       "50ml"
     ],
     "selectedVolume": "50ml",
-    "image": "https://images.unsplash.com/photo-1567928815117-ac372134c441?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-13.jpg",
+    "secondaryImage": "/products/pdf-img-32.jpg",
     "description": "Combines fermented Rice Water and cooling Mountain Aloe to create a refreshing water-burst sun lotion. Balances combination skin with comfortable, non-greasy, all-day broad-spectrum UV protection.",
     "keyIngredients": [
       "Fermented Rice Water",
@@ -928,8 +928,8 @@ SEED_PRODUCTS = [
       "50ml"
     ],
     "selectedVolume": "50ml",
-    "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1608248597263-00079e95a329?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-31.jpg",
+    "secondaryImage": "/products/pdf-img-19.jpg",
     "description": "An advanced protective elixir combining Kashmir Saffron, Wild Amla Vitamin C, and Red Raspberry Seed Oil. Blocks 98% of burning UV rays while actively neutralizing free radicals that cause collagen loss and hyperpigmentation.",
     "keyIngredients": [
       "Kashmiri Saffron Extract",
@@ -967,8 +967,8 @@ SEED_PRODUCTS = [
       "100g"
     ],
     "selectedVolume": "100g",
-    "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-26.jpg",
+    "secondaryImage": "/products/pdf-img-34.jpg",
     "description": "An authentic classical Ayurvedic formulation of Wild Kasturi Turmeric root, Kashmiri Saffron, White Kaolin clay, Sandalwood, and Licorice extract. Draws out sun damage, reverses deep sun tanning, and unveils luminous clarity.",
     "keyIngredients": [
       "Wild Kasturi Manjal (Turmeric)",
@@ -1006,8 +1006,8 @@ SEED_PRODUCTS = [
       "100g"
     ],
     "selectedVolume": "100g",
-    "image": "https://images.unsplash.com/photo-1608248597263-00079e95a329?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-34.jpg",
+    "secondaryImage": "/products/pdf-img-36.jpg",
     "description": "Designed specifically for sensitive and dry skin types that cannot tolerate drying clay masks. Formulated in a luxurious cream base with Mulethi (Licorice root), Mysore Sandalwood oil, Sweet Almond milk, and Rose hydrosol to reverse sun tan without tightness.",
     "keyIngredients": [
       "Mulethi (Licorice Root)",
@@ -1044,8 +1044,8 @@ SEED_PRODUCTS = [
       "100g"
     ],
     "selectedVolume": "100g",
-    "image": "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1608248597263-00079e95a329?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-27.jpg",
+    "secondaryImage": "/products/pdf-img-06.jpg",
     "description": "A decadent sleeping pack powered by Tremella Snow Mushroom\u2014a sacred botanical holding 500x its weight in water\u2014blended with Damask Rose hydrosol, Shorea butter, and tri-molecular Hyaluronic acid. Awakens parched skin with plump, dewy bounce.",
     "keyIngredients": [
       "Tremella Snow Mushroom",
@@ -1082,8 +1082,8 @@ SEED_PRODUCTS = [
       "100g"
     ],
     "selectedVolume": "100g",
-    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1567928815117-ac372134c441?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-05.jpg",
+    "secondaryImage": "/products/pdf-img-06.jpg",
     "description": "An instant cooling rescue jelly mask formulated with cold-pressed Himalayan Cucumber juice, Mountain Aloe Vera, and Peppermint hydrosol. Quenches oily and combination skin with pure hydration without adding any oil.",
     "keyIngredients": [
       "Himalayan Cucumber Juice",
@@ -1121,8 +1121,8 @@ SEED_PRODUCTS = [
       "400ml"
     ],
     "selectedVolume": "250ml",
-    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-23.jpg",
+    "secondaryImage": "/products/pdf-img-22.jpg",
     "description": "Specifically formulated to clear stubborn body blemishes on the back, shoulders, and chest. Combines cold-pressed Himalayan Neem with Black Willow Bark (natural salicylic acid) and Tea Tree to clear clogged pores and soothe inflammation.",
     "keyIngredients": [
       "Wild Himalayan Neem",
@@ -1159,8 +1159,8 @@ SEED_PRODUCTS = [
       "400ml"
     ],
     "selectedVolume": "250ml",
-    "image": "https://images.unsplash.com/photo-1608248597263-00079e95a329?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-09.jpg",
+    "secondaryImage": "/products/pdf-img-22.jpg",
     "description": "Transform daily bathing into a restorative lipid bath. Packed with unrefined Raw Shea butter, cold-pressed Sweet Almond oil, and creamy Oat milk. Replenishes chronically dry, itchy, or scaly body skin with long-lasting hydration.",
     "keyIngredients": [
       "Raw Shea Butter",
@@ -1197,8 +1197,8 @@ SEED_PRODUCTS = [
       "400ml"
     ],
     "selectedVolume": "250ml",
-    "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-22.jpg",
+    "secondaryImage": "/products/pdf-img-11.jpg",
     "description": "A comforting hypoallergenic formula crafted for eczema-prone, reactive, or easily inflamed body skin. Features certified organic Calendula flowers and micronized Colloidal Oatmeal to calm irritation and maintain barrier integrity.",
     "keyIngredients": [
       "Organic Calendula Flower Extract",
@@ -1236,8 +1236,8 @@ SEED_PRODUCTS = [
       "400ml"
     ],
     "selectedVolume": "250ml",
-    "image": "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-08.jpg",
+    "secondaryImage": "/products/pdf-img-04.jpg",
     "description": "An invigorating daily body wash powered by 5% fermented plant Lactic Acid (AHA) and wild Mulberry & Bearberry extracts. Gently micro-exfoliates sun tan, keratosis pilaris (strawberry skin bumps), and hyperpigmentation on knees and elbows.",
     "keyIngredients": [
       "Plant Lactic Acid (AHA 5%)",
@@ -1274,8 +1274,8 @@ SEED_PRODUCTS = [
       "400ml"
     ],
     "selectedVolume": "250ml",
-    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1567928815117-ac372134c441?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-21.jpg",
+    "secondaryImage": "/products/pdf-img-04.jpg",
     "description": "Inspired by the misty pine and deodar forests of Himachal. Steam-distilled Himalayan Cedarwood and Wild Nilgiri Eucalyptus provide an uplifting aromatherapy experience that revives fatigued muscles and purifies skin.",
     "keyIngredients": [
       "Steam-Distilled Himalayan Cedarwood",
@@ -1313,8 +1313,8 @@ SEED_PRODUCTS = [
       "400ml"
     ],
     "selectedVolume": "250ml",
-    "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80",
-    "secondaryImage": "https://images.unsplash.com/photo-1608248597263-00079e95a329?auto=format&fit=crop&w=800&q=80",
+    "image": "/products/pdf-img-10.jpg",
+    "secondaryImage": "/products/pdf-img-09.jpg",
     "description": "Roasted Coorg Arabica Coffee extract packed with caffeine stimulates microcirculation and lymphatic drainage, helping reduce the appearance of cellulite. Infused with warm Ceylon Cinnamon and raw Cocoa butter for firmer, toned skin.",
     "keyIngredients": [
       "Roasted Coorg Arabica Coffee Extract",

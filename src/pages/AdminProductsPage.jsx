@@ -84,7 +84,7 @@ const CARRIER_OPTIONS = [
 ];
 
 // Helper to compress and optimize device-uploaded photos before storing
-const compressImageFile = (file, maxWidth = 1200, maxHeight = 1200, quality = 0.85) => {
+const compressImageFile = (file, maxWidth = 800, maxHeight = 800, quality = 0.78) => {
   return new Promise((resolve, reject) => {
     if (!file || !file.type.startsWith('image/')) {
       reject(new Error('Please select a valid image file (PNG, JPG, JPEG, WEBP, AVIF)'));
@@ -110,7 +110,10 @@ const compressImageFile = (file, maxWidth = 1200, maxHeight = 1200, quality = 0.
         canvas.height = height;
         const ctx = canvas.getContext('2d');
         ctx.drawImage(img, 0, 0, width, height);
-        const dataUrl = canvas.toDataURL('image/jpeg', quality);
+        let dataUrl = canvas.toDataURL('image/jpeg', quality);
+        if (dataUrl.length > 260000) {
+          dataUrl = canvas.toDataURL('image/jpeg', 0.62);
+        }
         resolve({
           dataUrl,
           name: file.name,
@@ -1378,11 +1381,19 @@ export default function AdminProductsPage() {
                 }
 
                 if (editingProduct.id && products.some((p) => p.id === editingProduct.id)) {
-                  await updateProduct(editingProduct.id, editingProduct);
-                  showToast(`Updated "${editingProduct.name}" successfully!`);
+                  const res = await updateProduct(editingProduct.id, editingProduct);
+                  showToast(
+                    res?.syncedToServer
+                      ? `Updated "${editingProduct.name}" & saved to live database!`
+                      : `Updated "${editingProduct.name}" locally (pending backend sync).`
+                  );
                 } else {
-                  await addProduct(editingProduct);
-                  showToast(`Created new product "${editingProduct.name}" successfully!`);
+                  const res = await addProduct(editingProduct);
+                  showToast(
+                    res?.syncedToServer
+                      ? `Created "${editingProduct.name}" & saved to live database!`
+                      : `Created "${editingProduct.name}" locally (pending backend sync).`
+                  );
                 }
 
                 setIsEditModalOpen(false);
