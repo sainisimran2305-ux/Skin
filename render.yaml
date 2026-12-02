@@ -19,7 +19,7 @@ services:
     staticPublishPath: ./dist
     envVars:
       - key: VITE_API_URL
-        value: https://prakriti-backend.onrender.com
+        value: https://skin-xe7f.onrender.com
     routes:
       - type: rewrite
         source: /*
